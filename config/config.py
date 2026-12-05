@@ -39,6 +39,7 @@ class AdwaitaDark:
     dialog_bg: str = "#36363a"
     thumbnail_bg: str = "#39393d"
     foreground: str = "#ffffff"
+    foreground_dim: str = "#727280"  # Not in the palette.
     error_bg: str = "#c01c28"
     error: str = "#ff938c"
     success_bg: str = "#26a269"
@@ -103,3 +104,74 @@ c.colors.completion.scrollbar.bg = AdwaitaDark.background_dark
 
 ## Color of the scrollbar handle in the completion view.
 c.colors.completion.scrollbar.fg = AdwaitaDark.accent_standalone
+
+## Background color of the statusbar in caret mode.
+# c.colors.statusbar.caret.bg = 'purple'
+
+## Foreground color of the statusbar in caret mode.
+# c.colors.statusbar.caret.fg = 'white'
+
+## Background color of the statusbar in caret mode with a selection.
+# c.colors.statusbar.caret.selection.bg = '#a12dff'
+
+## Foreground color of the statusbar in caret mode with a selection.
+# c.colors.statusbar.caret.selection.fg = 'white'
+
+## Background color of the statusbar in command mode.
+c.colors.statusbar.command.bg = AdwaitaDark.background_dark
+
+## Foreground color of the statusbar in command mode.
+c.colors.statusbar.command.fg = AdwaitaDark.foreground
+
+## Background color of the statusbar in private browsing + command mode.
+c.colors.statusbar.command.private.bg = AdwaitaDark.accent_background
+
+## Foreground color of the statusbar in private browsing + command mode.
+c.colors.statusbar.command.private.fg = AdwaitaDark.foreground
+
+## Background color of the statusbar in insert mode.
+c.colors.statusbar.insert.bg = AdwaitaDark.background_dark
+
+## Foreground color of the statusbar in insert mode.
+c.colors.statusbar.insert.fg = AdwaitaDark.accent_alt_standalone
+
+## Background color of the statusbar.
+c.colors.statusbar.normal.bg = AdwaitaDark.background_dark
+
+## Foreground color of the statusbar.
+c.colors.statusbar.normal.fg = AdwaitaDark.foreground_dim
+
+## Background color of the statusbar in passthrough mode.
+# c.colors.statusbar.passthrough.bg = 'darkblue'
+
+## Foreground color of the statusbar in passthrough mode.
+# c.colors.statusbar.passthrough.fg = 'white'
+
+## Background color of the statusbar in private browsing mode.
+c.colors.statusbar.private.bg = AdwaitaDark.accent_background
+
+## Foreground color of the statusbar in private browsing mode.
+c.colors.statusbar.private.fg = AdwaitaDark.foreground
+
+## Background color of the progress bar.
+c.colors.statusbar.progress.bg = AdwaitaDark.background_dark
+
+## Foreground color of the URL in the statusbar on error.
+c.colors.statusbar.url.error.fg = AdwaitaDark.error
+
+## Default foreground color of the URL in the statusbar.
+c.colors.statusbar.url.fg = AdwaitaDark.foreground_dim
+
+## Foreground color of the URL in the statusbar for hovered links.
+c.colors.statusbar.url.hover.fg = AdwaitaDark.accent_alt_standalone
+
+## Foreground color of the URL in the statusbar on successful load
+## (http).
+c.colors.statusbar.url.success.http.fg = AdwaitaDark.success_bg
+
+## Foreground color of the URL in the statusbar on successful load
+## (https).
+c.colors.statusbar.url.success.https.fg = AdwaitaDark.succes
+
+## Foreground color of the URL in the statusbar when there's a warning.
+c.colors.statusbar.url.warn.fg = AdwaitaDark.warning
