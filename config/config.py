@@ -5,19 +5,6 @@ config.load_autoconfig(False)
 
 c.auto_save.session = True
 
-## Default font families to use. Whenever "default_family" is used in a
-## font setting, it's replaced with the fonts listed here. If set to an
-## empty value, a system-specific monospace default is used.
-## Type: List of Font, or Font
-c.fonts.default_family = ["P052"]
-
-## Default font size to use. Whenever "default_size" is used in a font
-## setting, it's replaced with the size listed here. Valid values are
-## either a float value with a "pt" suffix, or an integer value with a
-## "px" suffix.
-## Type: String
-c.fonts.default_size = "12pt"
-
 """
 Colours.
 """
@@ -32,6 +19,7 @@ class AdwaitaDark:
     TODO: Allow the creation of instances for both light and dark themes,
     with the different accent colours."""
 
+    background_darker: str = "#101012"  # Not in the palette.
     background_dark: str = "#1d1d20"
     background: str = "#222226"
     overview_bg: str = "#28282c"
@@ -100,7 +88,7 @@ c.colors.completion.match.fg = AdwaitaDark.accent_standalone
 c.colors.completion.odd.bg = AdwaitaDark.background
 
 ## Color of the scrollbar in the completion view.
-c.colors.completion.scrollbar.bg = AdwaitaDark.background_dark
+c.colors.completion.scrollbar.bg = AdwaitaDark.background_darker
 
 ## Color of the scrollbar handle in the completion view.
 c.colors.completion.scrollbar.fg = AdwaitaDark.accent_standalone
@@ -118,7 +106,7 @@ c.colors.completion.scrollbar.fg = AdwaitaDark.accent_standalone
 # c.colors.statusbar.caret.selection.fg = 'white'
 
 ## Background color of the statusbar in command mode.
-c.colors.statusbar.command.bg = AdwaitaDark.background_dark
+c.colors.statusbar.command.bg = AdwaitaDark.background_darker
 
 ## Foreground color of the statusbar in command mode.
 c.colors.statusbar.command.fg = AdwaitaDark.foreground
@@ -243,3 +231,44 @@ c.colors.tabs.selected.odd.bg = AdwaitaDark.header_bg
 
 ## Foreground color of selected odd tabs.
 c.colors.tabs.selected.odd.fg = AdwaitaDark.foreground
+
+## Padding (in pixels) of the scrollbar handle in the completion window.
+c.completion.scrollbar.padding = 4
+
+## Width (in pixels) of the scrollbar in the completion window.
+c.completion.scrollbar.width = 12
+
+## Default font families to use. Whenever "default_family" is used in a
+## font setting, it's replaced with the fonts listed here. If set to an
+## empty value, a system-specific monospace default is used.
+## Type: List of Font, or Font
+c.fonts.default_family = ["P052"]
+
+## Default font size to use. Whenever "default_size" is used in a font
+## setting, it's replaced with the size listed here. Valid values are
+## either a float value with a "pt" suffix, or an integer value with a
+## "px" suffix.
+## Type: String
+c.fonts.default_size = "12pt"
+
+## Padding (in pixels) for the statusbar.
+## Type: Padding
+c.statusbar.padding = {"top": 4, "bottom": 4, "left": 4, "right": 4}
+
+## Scaling factor for favicons in the tab bar. The tab size is unchanged,
+## so big favicons also require extra `tabs.padding`.
+## Type: Float
+c.tabs.favicons.scale = 0.8
+
+## Padding (in pixels) for tab indicators.
+## Type: Padding
+c.tabs.indicator.padding = {"top": 2, "bottom": 2, "left": 0, "right": 8}
+
+## Padding (in pixels) around text for tabs.
+## Type: Padding
+c.tabs.padding = {"top": 8, "bottom": 8, "left": 8, "right": 8}
+
+## Hide the window decoration.  This setting requires a restart on
+## Wayland.
+## Type: Bool
+c.window.hide_decoration = True
