@@ -167,11 +167,79 @@ c.colors.statusbar.url.hover.fg = AdwaitaDark.accent_alt_standalone
 
 ## Foreground color of the URL in the statusbar on successful load
 ## (http).
-c.colors.statusbar.url.success.http.fg = AdwaitaDark.success_bg
+c.colors.statusbar.url.success.http.fg = AdwaitaDark.warning_bg
 
 ## Foreground color of the URL in the statusbar on successful load
 ## (https).
-c.colors.statusbar.url.success.https.fg = AdwaitaDark.succes
+c.colors.statusbar.url.success.https.fg = AdwaitaDark.accent_standalone
 
 ## Foreground color of the URL in the statusbar when there's a warning.
 c.colors.statusbar.url.warn.fg = AdwaitaDark.warning
+
+## Background color of the tab bar.
+c.colors.tabs.bar.bg = AdwaitaDark.background_dark
+
+## Background color of unselected even tabs.
+c.colors.tabs.even.bg = AdwaitaDark.background
+
+## Foreground color of unselected even tabs.
+c.colors.tabs.even.fg = AdwaitaDark.foreground
+
+## Color for the tab indicator on errors.
+c.colors.tabs.indicator.error = AdwaitaDark.error
+
+## Color gradient start for the tab indicator.
+c.colors.tabs.indicator.start = AdwaitaDark.accent_alt_standalone
+
+## Color gradient end for the tab indicator.
+c.colors.tabs.indicator.stop = AdwaitaDark.accent_standalone
+
+## Color gradient interpolation system for the tab indicator.
+## Valid values:
+##   - rgb: Interpolate in the RGB color system.
+##   - hsv: Interpolate in the HSV color system.
+##   - hsl: Interpolate in the HSL color system.
+##   - none: Don't show a gradient.
+c.colors.tabs.indicator.system = "rgb"
+
+## Background color of unselected odd tabs.
+c.colors.tabs.odd.bg = AdwaitaDark.background
+
+## Foreground color of unselected odd tabs.
+c.colors.tabs.odd.fg = AdwaitaDark.foreground
+
+## Background color of pinned unselected even tabs.
+c.colors.tabs.pinned.even.bg = AdwaitaDark.header_bg
+
+## Foreground color of pinned unselected even tabs.
+c.colors.tabs.pinned.even.fg = AdwaitaDark.foreground
+
+## Background color of pinned unselected odd tabs.
+c.colors.tabs.pinned.odd.bg = AdwaitaDark.header_bg
+
+## Foreground color of pinned unselected odd tabs.
+c.colors.tabs.pinned.odd.fg = AdwaitaDark.foreground
+
+## Background color of pinned selected even tabs.
+c.colors.tabs.pinned.selected.even.bg = AdwaitaDark.dialog_bg
+
+## Foreground color of pinned selected even tabs.
+c.colors.tabs.pinned.selected.even.fg = AdwaitaDark.foreground
+
+## Background color of pinned selected odd tabs.
+c.colors.tabs.pinned.selected.odd.bg = AdwaitaDark.dialog_bg
+
+## Foreground color of pinned selected odd tabs.
+c.colors.tabs.pinned.selected.odd.fg = AdwaitaDark.foreground
+
+## Background color of selected even tabs.
+c.colors.tabs.selected.even.bg = AdwaitaDark.header_bg
+
+## Foreground color of selected even tabs.
+c.colors.tabs.selected.even.fg = AdwaitaDark.foreground
+
+## Background color of selected odd tabs.
+c.colors.tabs.selected.odd.bg = AdwaitaDark.header_bg
+
+## Foreground color of selected odd tabs.
+c.colors.tabs.selected.odd.fg = AdwaitaDark.foreground
